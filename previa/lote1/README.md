@@ -36,7 +36,7 @@ Para conferência do muse antes da aprovação do Arthur. Não é publicação.
 - Legenda: https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/35/legenda.txt
 - CTA: Mandar ESCOCIA no direct
 
-## Post 36 · 26/12 · ETQ · 4 dos 10 destinos que mais cresceram nas buscas para 2027
+## Post 36 · 26/12 · ETQ · Quatro destinos em alta na seleção 2027 do Skyscanner
 
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/36/01.jpg
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/36/02.jpg
@@ -48,7 +48,7 @@ Para conferência do muse antes da aprovação do Arthur. Não é publicação.
 - Legenda: https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/36/legenda.txt
 - CTA: Mandar o nome do destino no direct
 
-## Post 37 · 28/12 · AVI · RG com mais de 10 anos pode barrar a viagem de janeiro
+## Post 37 · 28/12 · AVI · RG com mais de 10 anos pode barrar o embarque para países do Mercosul
 
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/37/01.jpg
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/37/02.jpg
