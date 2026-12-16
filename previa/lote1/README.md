@@ -2,7 +2,7 @@
 
 Para conferência do muse antes da aprovação do Arthur. Não é publicação.
 
-## Post 32 · 18/12 · TIP · Primeira vez na Europa: um país ou três?
+## Post 32 · 20/12 · TIP · Primeira vez na Europa: um país ou três?
 
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/32/01.jpg
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/32/02.jpg
@@ -12,7 +12,7 @@ Para conferência do muse antes da aprovação do Arthur. Não é publicação.
 - Legenda: https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/32/legenda.txt
 - CTA: Mandar EUROPA no direct
 
-## Post 33 · 20/12 · ED · Dolomitas no verão europeu
+## Post 33 · 18/12 · ED · Dolomitas no verão europeu
 
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/33/01.jpg
 - Legenda: https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/33/legenda.txt
