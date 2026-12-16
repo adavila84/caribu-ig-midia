@@ -39,8 +39,6 @@ Para conferência do muse antes da aprovação do Arthur. Não é publicação.
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote3/52/02.jpg
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote3/52/03.jpg
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote3/52/04.jpg
-- https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote3/52/05.jpg
-- https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote3/52/06.jpg
 - Legenda: https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote3/52/legenda.txt
 - CTA: Mandar AREQUIPA no direct
 
