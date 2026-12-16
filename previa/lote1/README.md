@@ -9,7 +9,6 @@ Para conferência do muse antes da aprovação do Arthur. Não é publicação.
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/32/03.jpg
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/32/04.jpg
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/32/05.jpg
-- https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/32/06.jpg
 - Legenda: https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/lote1/32/legenda.txt
 - CTA: Mandar EUROPA no direct
 
