@@ -9,7 +9,7 @@ Não é publicação: só vai ao ar com o "pode publicar" do Arthur. Datas são 
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/stories-radar-2812/carnaval-kenoa.jpg
 - Texto: Carnaval com o pé na areia, em Alagoas. Barra de São Miguel, Alagoas
 - Palavra no direct: CARNAVAL
-- Fontes: Datas do Carnaval, nome e endereço do hotel: e-mail do Kenoa Exclusive Beach Spa & Resort, 'Boas Festas | KENOA', 24/12/2026, conferido em 30/12/2026. Foto feita em Barra de São Miguel, segundo a página do Unsplash (https://unsplash.com/photos/jZs3T8Kwdjc).
+- Fontes: Carnaval de 05 a 10/02/2027: Tarifário Público 2027 no site do hotel, https://www.kenoaresort.com/wp-content/uploads/2026/09/Tarifa%CC%81rio-Pu%CC%81blico-2027-@-Kenoa-Resort_pt.pdf. Nome e local (Barra de São Miguel, AL): https://www.kenoaresort.com/resort/. Conferidos em 30/12/2026. Foto feita em Barra de São Miguel, segundo a página do Unsplash (https://unsplash.com/photos/jZs3T8Kwdjc).
 
 ## trem-al-andalus · 12/01/2027
 
@@ -27,7 +27,7 @@ Não é publicação: só vai ao ar com o "pode publicar" do Arthur. Datas são 
 - https://raw.githubusercontent.com/adavila84/caribu-ig-midia/main/previa/stories-radar-2812/neve-andes.jpg
 - Texto: Hora de planejar a neve de 2027 nos Andes. Valle Nevado: hospedagem a partir de 18 de junho.
 - Palavra no direct: NEVE
-- Fontes: Hospedagem em Valle Nevado a partir de 18/06/2027: https://www.vallenevado.com/en/hotel-promotions/hotels/, conferido em 30/12/2026. As três estações vêm do e-mail da Interpoint, 'Early Booking', 23/12/2026; a arte não afirma mais nada sobre Las Leñas e Termas de Chillán.
+- Fontes: Hospedagem em Valle Nevado a partir de 18/06/2027: https://www.vallenevado.com/en/hotel-promotions/hotels/. Las Leñas, centro de esqui nos Andes, Argentina: https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/esquiar-en-el-valle-de-las-lenas e https://laslenas.com/. Termas de Chillán, no centro de esqui Nevados de Chillán, Chile: https://termaschillan.cl/informacion-centro-de-ski/ e https://www.nevadosdechillan.com/andariveles-y-pistas. Conferidos em 30/12/2026.
 
 ## gorilas · 26/01/2027
 
